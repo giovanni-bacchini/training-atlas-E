@@ -1,0 +1,56 @@
+- Number of simulations: 200
+- Output directory: 4_motore_v1.1
+- Launch site: santa_margarida
+- Geometry v1.8, aerodynamics v1.8_nonozzle/CD_no_nozzle_1.8_cd_mach.csv, motor SRAD/v1.1, recovery v1.1, airbrakes None
+
+Out of Rail Time
+	Mean Value: 0.445 s
+	Standard Deviation: 0.001 s
+
+Out of Rail Velocity
+	Mean Value: 42.977 m/s
+	Standard Deviation: 0.088 m/s
+
+Apogee Time
+	Mean Value: 27.086 s
+	Standard Deviation: 0.057 s
+
+Apogee Altitude
+	Mean Value: 3640.058 m
+	Standard Deviation: 18.551 m
+
+Impact Velocity
+	Mean Value: -6.552 m/s
+	Standard Deviation: 0.07 m/s
+
+Initial Static Margin
+	Mean Value: 2.002 c
+	Standard Deviation: 0.041 c
+
+Out of Rail Static Margin
+	Mean Value: 2.141 c
+	Standard Deviation: 0.04 c
+
+Final Static Margin
+	Mean Value: 3.158 c
+	Standard Deviation: 0.04 c
+
+Maximum Velocity
+	Mean Value: 308.128 m/s
+	Standard Deviation: 1.216 m/s
+
+Maximum Acceleration
+	Mean Value: 124.496 m/s^2
+	Standard Deviation: 0.482 m/s^2
+
+Drogue Parachute Trigger Time
+	Mean Value: 27.195 s
+	Standard Deviation: 0.057 s
+
+Drogue Parachute Fully Inflated Time
+	Mean Value: 28.981 s
+	Standard Deviation: 0.115 s
+
+Drogue Parachute Fully Inflated Velocity
+	Mean Value: 32.764 m/s
+	Standard Deviation: 1.794 m/s

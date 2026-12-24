@@ -103,7 +103,8 @@ rocket_flight.export_kml(
     altitude_mode="relative_to_ground",
 )
 
-airbrakes_graph(rocket_flight, env, setting["target_apogee"], OUTPUT_DIR / "airbrakes.svg")
+if model.AIRBRAKES:
+    airbrakes_graph(rocket_flight, env, setting["target_apogee"], OUTPUT_DIR / "airbrakes.svg")
 plt.show()
 
 if export_mass_and_cg:
