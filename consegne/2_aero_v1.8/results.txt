@@ -19,26 +19,6 @@ Apogee Altitude
 	Mean Value: 3639.024 m
 	Standard Deviation: 19.193 m
 
-Apogee X Position
-	Mean Value: 460.481 m
-	Standard Deviation: 36.562 m
-
-Apogee Y Position
-	Mean Value: -664.966 m
-	Standard Deviation: 50.343 m
-
-Impact Time
-	Mean Value: 213.136 s
-	Standard Deviation: 1.433 s
-
-Impact X Position
-	Mean Value: 769.26 m
-	Standard Deviation: 41.87 m
-
-Impact Y Position
-	Mean Value: -598.33 m
-	Standard Deviation: 58.388 m
-
 Impact Velocity
 	Mean Value: -5.555 m/s
 	Standard Deviation: 0.054 m/s
@@ -63,22 +43,6 @@ Maximum Acceleration
 	Mean Value: 124.475 m/s^2
 	Standard Deviation: 0.515 m/s^2
 
-Maximum Aerodynamic Drag
-	Mean Value: 307.688 N
-	Standard Deviation: 3.415 N
-
-Maximum Aerodynamic Lift
-	Mean Value: 207.918 N
-	Standard Deviation: 28.747 N
-
-Maximum Aerodynamic Spin Moment
-	Mean Value: 0.0 N*m
-	Standard Deviation: 0.0 N*m
-
-Maximum Aerodynamic Bending Moment
-	Mean Value: 3.052 N*m
-	Standard Deviation: 0.07 N*m
-
 Drogue Parachute Trigger Time
 	Mean Value: 27.193 s
 	Standard Deviation: 0.058 s
@@ -90,4 +54,3 @@ Drogue Parachute Fully Inflated Time
 Drogue Parachute Fully Inflated Velocity
 	Mean Value: 32.811 m/s
 	Standard Deviation: 1.874 m/s
-
