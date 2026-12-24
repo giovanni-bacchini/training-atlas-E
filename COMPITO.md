@@ -92,7 +92,7 @@ L'export di RASAero va in **due** posti: nella cartella dello strumento che lo c
    ```
 4. **Copia** l'export anche in `simulation_inputs/aerodynamic_data/rocket_body/v1.8_nonozzle/CD_no_nozzle_1.8.CSV`.
 5. Controlla il file convertito: righe `mach,cd` senza intestazione, da Mach 0.01 a 25.
-6. In `atlas_model.py` metti `AERODYNAMICS = "v1.8_nonozzle/CD_no_nozzle_1.8_cd_mach.csv"`.
+6. In `atlas_model.py` metti `AERODYNAMICS = "v1.8_nonozzle/CD_no_nozzle_1.8_cd_mach.csv".
 7. `output_dir_name = '2_aero_v1.8'`, lancia, prepara la consegna.
 
 ## Caso 3: `3_recovery_v1.1`

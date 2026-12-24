@@ -23,12 +23,12 @@ import pandas as pd
 
 #-------------------------------------------------------------------------------------------------------- VERSIONS
 GEOMETRY = "v1.8"                                   # simulation_inputs/geometry_data/<version>/
-AERODYNAMICS = "v1.4/CD_Mach_Test_Atlas_v_1.2_SDRAD_cd_mach.csv"         # simulation_inputs/aerodynamic_data/rocket_body/<file>
-MOTOR = "SRAD/v1.0"             # simulation_inputs/propulsion_data/<motor>/
-RECOVERY = "v1.0"                                   # simulation_inputs/recovery_data/<version>/
+AERODYNAMICS = "v1.8_nonozzle/CD_no_nozzle_1.8_cd_mach.csv"         # simulation_inputs/aerodynamic_data/rocket_body/<file>
+MOTOR = "SRAD/v1.1"             # simulation_inputs/propulsion_data/<motor>/
+RECOVERY = "v1.1"                                   # simulation_inputs/recovery_data/<version>/
 AIRBRAKES = None                                    # None = no airbrakes, or "v1.0"
-LAUNCH_SITE = "santa_margarida"                     # simulation_inputs/environment_data/<site>/
-LAUNCH_DATE = (2024, 10, 11, 12)                    # (Year, Month, Day, Hour UTC)
+LAUNCH_SITE = "rovigo"                     # simulation_inputs/environment_data/<site>/
+LAUNCH_DATE = (2026, 12, 11, 12)                    # (Year, Month, Day, Hour UTC)
 
 # Airbrake controller: 1 = predictive scan of 13 openings, 2 = Simulink model (apogee predictor + PI + servo)
 funz_di_controllo = 1
@@ -39,7 +39,7 @@ funz_di_controllo = 1
 # ecmwf_ifs025 (15 days, covers the entire world)
 # The download is saved in the site folder (<site>_forecast_<model>_<day>.json) and used again by every run:
 # delete the file to download a newer forecast.
-FORECAST_MODEL = "icon_eu"
+FORECAST_MODEL = "icon_d2"
 
 # Multiplier of the drag curve, to add uncertainty to the aerodynamic data (mean, std)
 DRAG_FACTOR = (1.0, 0.001)
